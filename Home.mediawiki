@@ -7,7 +7,7 @@ __TOC__
 
 = Interface Extensions =
 
-=== LyricsFinder ===
+== LyricsFinder ==
 
 The LyricsFinder extension is both a plug-in for the J. River Media Center and a standalone program that connects to a local og remote Media Center.
 
