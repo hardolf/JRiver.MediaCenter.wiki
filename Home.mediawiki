@@ -20,6 +20,3 @@ The LyricsFinder extension is both a plug-in for the J. River Media Center and a
 == Track Info ==
 
 [[Track Info Visualizations | Look here for track info visualization examples]]
-
-[[Category:JRiver.MediaCenter]]
-
