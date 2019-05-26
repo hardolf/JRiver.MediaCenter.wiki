@@ -18,3 +18,18 @@ The LyricsFinder extension is both a plug-in for the J. River Media Center and a
 == Track Info ==
 
 [[Track Info Visualizations | Look here for track info visualization examples]]
+
+= References =
+{| class="wikitable"
+! style="text-align:left;" | Name !! URL !! Comments
+|- 
+| J. River                 || https://www.jriver.com/                                    || J. River company web site
+|- 
+| Forum                    || https://yabb.jriver.com/interact/                          || Media Center forum
+|-
+| Wiki                     || https://wiki.jriver.com/                                   || Media Center wiki
+|-
+| DevZone                  || https://wiki.jriver.com/index.php/DevZone                  || Developers' zone
+|-
+| Plug-ins and accessories || https://accessories.jriver.com/mediacenter/accessories.php || Published extensions for Media Center
+|}
