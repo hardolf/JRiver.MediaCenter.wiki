@@ -5,9 +5,7 @@ This page contains information on the Hardolf extensions to the J. River Media C
 
 __TOC__
 
-= Extensions =
-
-== Interface Extensions ==
+= Interface Extensions =
 
 === LyricsFinder ===
 
