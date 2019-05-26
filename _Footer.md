@@ -1,2 +1,0 @@
-***
-JRiver.MediaCenter wiki
