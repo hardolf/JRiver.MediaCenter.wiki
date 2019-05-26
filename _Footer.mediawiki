@@ -1,2 +1,2 @@
 ----
-[https://github.com/hardolf/JRiver.MediaCenter/wiki | Hardolf/JRiver.MediaCenter wiki on GitHub]
+[[https://github.com/hardolf/JRiver.MediaCenter/wiki | Hardolf/JRiver.MediaCenter wiki on GitHub]]
