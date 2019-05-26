@@ -1,0 +1,25 @@
+= Welcome to the JRiver.MediaCenter wiki =
+
+This page contains information on the Hardolf extensions to the J. River Media Center.
+[[File:Mc main.png|right|500px]]
+
+__TOC__
+
+= Extensions =
+
+== Interface Extensions ==
+
+=== LyricsFinder ===
+
+The LyricsFinder extension is both a plug-in for the J. River Media Center and a standalone program that connects to a local og remote Media Center.
+
+[[LyricsFinder | Look here for more information]]
+
+= Visualizations =
+
+== Track Info ==
+
+[[Track Info Visualizations | Look here for track info visualization examples]]
+
+[[Category:JRiver.MediaCenter]]
+
