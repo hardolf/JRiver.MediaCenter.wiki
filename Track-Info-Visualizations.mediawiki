@@ -6,7 +6,7 @@ __TOC__
 = Image, Details and Lyrics =
 This track info page looks like this:
 
-[[File:Mc main.png|600]]
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/MediaCenter_Main.png|600]]
 
 == Source ==
 The shown track info page is using an HTML file, a CSS stylesheet file, a background image file and a JavaScript file:
@@ -23,5 +23,5 @@ The 4 files are placed here in a typical 32-bit installation of the Media Center
 
  C:\Program Files (x86)\J River\Media Center 24\Visualizations\Track Info\Bent\
 
-(You can use any name other than ''Bent'')
+You can use any name other than ''Bent'', of course :-)
 
