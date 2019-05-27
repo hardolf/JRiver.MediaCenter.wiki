@@ -1,4 +1,5 @@
 This page contains information on the LyricsFinder extension to the J. River Media Center.
+
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_Main.png|right|800px]]
 
 __TOC__
@@ -19,7 +20,7 @@ Features:
 * Uses the JRiver Media Center REST Web service (MCWS), thus allowing the LyricsFinder standalone program and the Media Center to be on different machines.
 
 = Installation =
-
+...Pending the first release...
 
 = Development = 
 
