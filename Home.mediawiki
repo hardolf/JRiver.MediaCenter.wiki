@@ -1,7 +1,7 @@
 = Welcome to the JRiver.MediaCenter wiki =
 
 This page contains information on the Hardolf extensions to the J. River Media Center.
-[[File:Mc main.png|right|500px]]
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/MediaCenter_Main.png]]
 
 __TOC__
 
