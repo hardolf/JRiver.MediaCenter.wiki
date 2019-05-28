@@ -1,6 +1,6 @@
 = Welcome to the JRiver.MediaCenter wiki =
 
-This wiki contains information on the Hardolf extensions to the J. River Media Center.
+This wiki contains information on the Hardolf extensions to the JRiver Media Center.
 
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/MediaCenter_Main.png|right|500px]]
 
@@ -10,7 +10,7 @@ __TOC__
 
 == LyricsFinder ==
 
-The LyricsFinder extension is both a plug-in for the J. River Media Center and a standalone program that connects to a local og remote Media Center.
+The LyricsFinder extension is both a plug-in for the JRiver Media Center and a standalone program that connects to a local og remote Media Center.
 
 [[LyricsFinder | Look here for more information]]
 
@@ -24,7 +24,7 @@ The LyricsFinder extension is both a plug-in for the J. River Media Center and a
 {| class="wikitable"
 ! style="text-align:left;" | Name !! URL !! Comments
 |- 
-| J. River                 || https://www.jriver.com/                                    || J. River company web site
+| JRiver                   || https://www.jriver.com/                                    || JRiver company web site
 |- 
 | Forum                    || https://yabb.jriver.com/interact/                          || Media Center forum
 |-
