@@ -1,5 +1,5 @@
 
-On this page you can see examples of track info visualization extensions to the J. River Media Center.
+On this page you can see examples of track info visualization extensions to the JRiver Media Center.
 
 __TOC__
 
