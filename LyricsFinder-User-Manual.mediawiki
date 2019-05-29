@@ -1,4 +1,5 @@
 Thia page contains the LyricsFinder user manual.
+
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_Main.png|right|600px]]
 
 __TOC__
