@@ -1,4 +1,5 @@
 This page contains information on the LyricsFinder extension to the JRiver Media Center.
+
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_Main.png|right|600px]]
 
 __TOC__
