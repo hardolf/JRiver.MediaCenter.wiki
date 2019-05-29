@@ -1,6 +1,5 @@
 This page contains information on the LyricsFinder extension to the JRiver Media Center.
-
-[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_Main.png|right|800px]]
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_Main.png|right|600px]]
 
 __TOC__
 
@@ -20,10 +19,16 @@ Features:
 * Uses the JRiver Media Center REST Web service (MCWS), thus allowing the LyricsFinder standalone program and the Media Center to be on different machines.
 
 = Installation =
-...Pending the first release...
+The LyricsFinder can be installed on Windows 32- or 64-bit systems, from Windows 7 and newer.
 
-= Development = 
+[[LyricsFinder Installation | Look here for installation instructions]]
 
-== Source ==
-You can find the source files here: https://github.com/hardolf/JRiver.MediaCenter/tree/master/LyricsFinder
+
+= User Manual =
+[[LyricsFinder User Manual | Look here for the user manual]]
+
+
+= Development =
+[[LyricsFinder Development | Look here for development details]]
+
 
