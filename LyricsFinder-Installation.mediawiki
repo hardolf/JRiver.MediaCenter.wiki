@@ -1,0 +1,8 @@
+Thia page describes the installation of the LyricsFinder.
+__TOC__
+
+= Release =
+You can find the current and previous release binary files on GitHub here: https://github.com/hardolf/JRiver.MediaCenter/releases
+
+The GitHub repository also includes a wiki and a project page for issue processing as well as the release binaries.
+
