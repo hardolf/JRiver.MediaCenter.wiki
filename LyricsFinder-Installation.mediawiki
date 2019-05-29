@@ -1,4 +1,5 @@
 Thia page describes the installation of the LyricsFinder.
+
 __TOC__
 
 = Release =
