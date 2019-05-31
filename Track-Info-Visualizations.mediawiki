@@ -3,7 +3,7 @@ On this page you can see examples of track info visualization extensions to the 
 
 __TOC__
 
-= Image, Details and Lyrics =
+= Cover, Details and Lyrics =
 This track info page looks like this:
 
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/MediaCenter_Main.png|600]]
