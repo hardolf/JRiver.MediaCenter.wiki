@@ -10,16 +10,18 @@ The image shows the LyricsFinder as a Media Center plug-in.
 
 When used as a standalone program, only the contents of the LyricsFinder tab in the image is displayed - and there is an extra "Exit" button in the lower right corner.
 
-In the remaining text, we confine ourselves with the contents of the LyricsFinder tab is described.<br />
+In the remaining text, we confine ourselves with describing the contents of the LyricsFinder tab.<br />
 We call this the ''Main Window''.
 
 == Main Window Elements ==
 The main window has these elements:
 
-* [[#Top Menu Strip | A menu strip along the top]]
-* [[#Grid Columns | A grid with columns]]
-* [[#Action Buttons | An action strip with a couple of buttons on the right]]
-* [[#Bottom Status Strip | A status strip along the bottom]]
+* A menu strip along the top
+* A grid with columns
+* An action strip with a couple of buttons on the right
+* A status strip along the bottom
+
+The elements are described in the following.
 
 === Top Menu Strip ===
 The menu strip has these menus:
