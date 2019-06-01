@@ -1,0 +1,8 @@
+This page describes the use of the Lyric Service Window in LyricsFinder.
+
+__TOC__
+
+= Lyric Service Window =
+The lyric service window opens when clicking the Tools > Lyric services menu.
+
+It is used to activate or deactivate the different lyric services and the order they are used in the lyric searches.
