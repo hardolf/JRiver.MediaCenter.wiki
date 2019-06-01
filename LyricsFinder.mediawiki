@@ -5,31 +5,33 @@ This page contains information on the LyricsFinder extension to the JRiver Media
 __TOC__
 
 = Features =
-The LyricsFinder finds lyrics for the currently playing songs in the "Playing Now" list.
+The LyricsFinder looks for lyrics in public lyric web services. Lookup is done for all - or just one at a time - of the current songs in the "Playing Now" list in the JRiver Media Center.
 
 The LyricsFinder can be used as a standalone program and/or as a plug-in for the JRiver Media Center.
 
 Features:
 
 * Automatic search for lyrics in several public lyrics services.
-* Automatic update of the lyrics tags of the current Media Center playlist tunes' files.
-* Manual search for lyrics from the lyrics services for a single playlist tune at a time.
+* Automatic update of the lyrics tags of the current Media Center playlist songs' files.
+* Manual search for lyrics from the lyrics services for a single playlist song at a time.
 * Simple Lyrics editor.
 * Selection of the public lyrics services to be used and the order in which they are called during search.
 * Installation as a JRiver Media Center plugin and/or standalone lyrics finder with connection to a running local or remote Media Center.
 * Uses the JRiver Media Center REST Web service (MCWS), thus allowing the LyricsFinder standalone program and the Media Center to be on different machines.
 
 = Installation =
-The LyricsFinder can be installed on Windows 32- or 64-bit systems, from Windows 7 and newer.
+The LyricsFinder can be installed on 32- or 64-bit Windows systems, from Windows 7 and newer.
 
 [[LyricsFinder Installation | Look here for installation instructions]]
 
 
 = User Manual =
+The user manual is found in this wiki.
+
 [[LyricsFinder User Manual | Look here for the user manual]]
 
 
 = Development =
+The LyricsFinder is maintained in Microsoft Visual Studio 2017, 2019 and newer, minimum Community edition, using the C# language.
+
 [[LyricsFinder Development | Look here for development details]]
-
-
