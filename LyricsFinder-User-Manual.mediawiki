@@ -5,3 +5,78 @@ Thia page contains the LyricsFinder user manual.
 __TOC__
 
 = Main Window =
+An example of the main window in the LyricsFinder is shown at the top of this page.<br />
+The image shows the LyricsFinder as a Media Center plug-in.
+
+When used as a standalone program, only the contents of the LyricsFinder tab in the image is displayed - and there is an extra "Exit" button in the lower right corner.
+
+In the remaining text, we confine ourselves with the contents of the LyricsFinder tab is described.<br />
+We call this the ''Main Window''.
+
+== Main Window Elements ==
+The main window has these elements:
+
+* [[#Top Menu Strip | A menu strip along the top]]
+* [[#Grid Columns | A grid with columns]]
+* [[#Action Buttons | An action strip with a couple of buttons on the right]]
+* [[#Bottom Status Strip | A status strip along the bottom]]
+
+=== Top Menu Strip ===
+The menu strip has these menus:
+
+{| class="wikitable"
+! style="text-align:left;" | Menu !! Functions                                                            || Comments
+|- 
+| File                            || Reconnect to Media Center<br />Save found lyrics to the songs' tags  || Reconnects and reads the "Playing Now" list again.<br />Only tested om MP3 files!
+|- 
+| Tools                           || Start/Stop search all<br />Lyric services<br />Show logs folder      || Same as the action button with the same name.<br />Opens a window where you can activate the lyric services and their order in the search.<br />Opens a windows file explorer in the logs folder (%USERPROFILE%\Documents\LyricsFinder\).
+|-
+| Help                            || Help contents<br />About LyricsFinder                                || Displays this wiki page.<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document.
+|}
+
+=== Grid Columns ===
+The columns in the grid are:
+
+{| class="wikitable"
+! style="text-align:left;" | Column Title !! Function !! Actions
+|- 
+| Cover        || Shows the album cover for the song  || When hovering with the mouse, the album cover is shown in a larger version.
+|- 
+| Artist       || Song artist                         || When clicking, the song is played.
+|-
+| Album        || Album name                          || When clicking, the song is played.
+|-
+| Title        || Title of the song                   || When clicking, the song is played.
+|-
+| Lyrics       || The lyrics of the song, if present  || When clicking, a lyric editor window opens.<br />Search for lyrics can be made in that window.
+|-
+| Status       || Lyric status, e.g. "Processing"     ||
+|}
+
+=== Action Buttons ===
+The action strip has these buttons in the right side:
+
+{| class="wikitable"
+! style="text-align:left;" | Button !! Function                                                                                                  !! Comment
+|- 
+| Skip/Overwrite existing lyrics    || Determines whether or not any existing lyrics are overwritten during the automatic search                 || The button text toggles between "Skip" and "Overwrite".
+|- 
+| Start/Stop search all             || Starts or stops the automatic search for lyrics for all the songs in the "Playing Now" Media Center list  || The button text toggles between "Start" and "Stop".
+|}
+
+=== Bottom Status Strip ===
+The status strip shows the status and progress during the automatic search as well as warnings and error messages encountered.
+
+= Lyrics Window =
+The lyrics window opens when clicking in a songs' "Lyrics" column.
+
+It is used to edit the selected song's lyric and/or search for other lyrics in the different lyric services.
+
+[[Lyrics Window | Look here for details on the Lyrics Window]]
+
+= Lyric Service Window =
+The lyric service window opens when clicking the ''Tools'' > ''Lyric services'' menu.
+
+It is used to activate or deactivate the different lyric services and the order they are used in the lyric searches.
+
+[[Lyric Service Window | Look here for details on the Lyrics Service Window]]
