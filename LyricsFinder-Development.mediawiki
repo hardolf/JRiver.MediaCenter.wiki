@@ -1,4 +1,4 @@
-Thia page describes some development details for the LyricsFinder.
+This page describes some development details for the LyricsFinder.
 
 __TOC__
 
