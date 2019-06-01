@@ -5,7 +5,58 @@ __TOC__
 = Source =
 The LyricsFinder is developed in Visual Studio 2017 and 2019, in C# language.
 
-You can find the source files on GitHub here: https://github.com/hardolf/JRiver.MediaCenter/tree/master/LyricsFinder
+You can find the source files on GitHub here: https://github.com/hardolf/JRiver.MediaCenter.<br />The solution file is "/LyricsFinder.sln" and the projects are in the "/LyricsFinder" ´subfolder.
 
-The GitHub repository also includes a wiki and a project page for issue processing as well as the release binaries.
+The GitHub repository also includes the release binaries, this wiki and 2 project pages:
 
+* Bug reporting and user feedback: https://github.com/hardolf/JRiver.MediaCenter/projects/3
+* Development issues: https://github.com/hardolf/JRiver.MediaCenter/projects/2
+
+= Private Settings =
+All private settings are kept in private configuration files.
+
+* Examples: "App.private.config", "LyricsFinderCore.dll.private.config", "ApiseedsService.dll.private.config"
+
+In each project that needs private settings, there is also a "App.template.config" file to show you the information, you must enter yourself.
+
+You can safely enter your own settings into the "App.private.config" files - they will not be pushed to the repository.
+
+Therefore, it is '''important, that you don't remove the "App.private.config" line in the ".ignore" file in your ".gis" folder!'''
+
+= Solution Projects =
+The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" subfolder:
+
+{| class="wikitable"
+! style="text-align:left;" | Name !! Comments
+|- 
+| LyricsFinderCore   || This is where the user interface is and all the action takes place.<br />The class is a WinForms UserControl.
+|-
+| LyricsFinderExe    || The standalone program.<br />It instantiates the LyricsFinderCore class.
+|-
+| LyricsFinderPlugin || The plug-in to the Mediacenter.<br />The class inherits from the LyricsFinderCore class.
+|-
+| LyricServices      || This folder contains the lyric service projects that do the actual lyrics lookup in the lyric services.<br />They are loaded by LyricsFinderCore at runtime and are therefore plug-ins by nature.
+|-
+| Documentation      || Holds and handles the documentation files.
+|-
+| Installation       || Used in the release creation process.
+|-
+| Utility            || Like the name suggests, you will find several small utility methods here, as well as solution-wide constants.<br />The project is not in the ''LyricsFinder'' folder but in the root folder,<br />because it may also be shared by other projects in the future.
+|-
+| MessageInspection  || Used in lyric service projects that connects to SOAP services.<br />This class handles proper logging of requests and responses to and from the lyric service.<br />The project is not in the ''LyricsFinder'' folder but in the root folder,<br />because it may also be shared by other projects in the future.
+|}
+
+= Lyric Service Projects =
+Currently there are these lyric service projects in the solution in the "/LyricsFinder/LyricServices/" folder:
+
+{| class="wikitable"
+! style="text-align:left;" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
+|- 
+| ApiseedsService   || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || No user ID required, token required, may be obtained from the documentation site.
+|-
+| ChartLyricsService || Chart Lyrics || http://www.chartlyrics.com || http://api.chartlyrics.com/ || http://api.chartlyrics.com/apiv1.asmx?WSDL || None || No user ID or token required.
+|-
+| MusiXmatchService  || Musixmatch API || http://www.musixmatch.com/ || https://developer.musixmatch.com/documentation || http://api.musixmatch.com/ws/1.1/ || Only the first 30% of the found lyric text is returned under the free plan.<br />Paid plans are available. || No user ID required, token required, may be obtained from: https://developer.musixmatch.com/signup.
+|-
+| Stands4Service     || STANDS4 Lyrics.com || https://www.lyrics.com/ || https://www.abbreviations.com/api.php || https://www.abbreviations.com/services/v2/lyrics.php || Limit of 100 requests per day under the free plan.<br />Paid plans are available. || User ID and token required, may be obtained from the documentation site.
+|}
