@@ -1,4 +1,4 @@
-Thia page describes the installation of the LyricsFinder.
+This page describes the installation of the LyricsFinder.
 
 __TOC__
 
