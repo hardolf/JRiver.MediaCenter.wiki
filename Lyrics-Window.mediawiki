@@ -1,0 +1,9 @@
+Thia page describes the use of the Lyrics Window in LyricsFinder.
+
+__TOC__
+
+= Lyrics Window =
+
+The lyrics window opens when clicking in a songs' "Lyrics" column.
+
+It is used to edit the selected song's lyric and/or search for other lyrics in the different lyric services.
