@@ -1,4 +1,4 @@
-Thia page describes the use of the Lyrics Window in LyricsFinder.
+This page describes the use of the Lyrics Window in LyricsFinder.
 
 __TOC__
 
