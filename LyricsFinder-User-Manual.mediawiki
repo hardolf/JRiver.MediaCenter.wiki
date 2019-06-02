@@ -4,6 +4,10 @@ This page contains the LyricsFinder user manual.
 
 __TOC__
 
+= Installation and Configuration =
+
+[[LyricsFinder Installation | Look here for details on the installation and configuration of the LyricsFinder before starting to use it]].
+
 = Main Window =
 An example of the main window in the LyricsFinder is shown at the top of this page.<br />
 The image shows the LyricsFinder as a Media Center plug-in.
