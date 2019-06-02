@@ -1,6 +1,6 @@
 This page describes the use of the Lyrics Window in LyricsFinder.
 
-[[File:LyricsFinder LyricsWindow.png]]
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_LyricsWindow.png]]
 
 __TOC__
 
@@ -15,11 +15,12 @@ When opened, a window like the one at top of this page is displayed.
 Here you can edit the lyric and it is saved when closing the window by clicking the "Close" button or pressing the "Esc" key.
 
 == Search ==
-You can search for other lyrics - and maybe better - by clicking the "Search" button.
+You can search for other lyrics - and maybe better ones - by clicking the "Search" button.<br />
+Before doing that, you may modify the search parameters by changing the Artist, Album and/or Track Title, if a previous search is unsuccessful.
 
-This will open a search window to the left, showing the search processing, like this:
+The search will open a search window to the left, showing the search processing, like this:
 
-[[File:LyricsFinder LyricsWindow Search.png]]
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_LyricsWindow_Search.png]]
 
 Depending on how many lyric services you have activated and how many lyrics are found, the search may take a while.
 
