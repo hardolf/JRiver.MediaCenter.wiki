@@ -82,3 +82,23 @@ The lyric service window opens when clicking the ''Tools'' > ''Lyric services'' 
 It is used to activate or deactivate the different lyric services and the order they are used in the lyric searches.
 
 [[Lyric Service Window | Look here for details on the Lyrics Service Window]]
+
+= Automatic Search =
+Instead of editing and/or searching for lyrics one song at a time, you can let LyricsFinder search for lyrics for all the songs in the playlist and either skip or overwrite existing lyrics, depending on your choice.
+
+For each song, the first lyric found will be the one used.<br />
+This is why you can change the order of the lyric services (in the Lyric Service Window), so that your favorite service has  the first search attempt for each song.
+
+Depending on how many songs you have in the "Playing Now" list - and how many lyric services you have activated, the automatic search may take a considerable amount of time.
+
+You should also consider any restrictions on the number of search requests per day, for example.<br />
+If the search exceeds a given active lyric service's quota, the automatic search will stop with an error message.
+
+You then have the option to deactivate the lyric service and resume the automatic search - or just wait 'till next day to continue.
+
+= Saving the Changes =
+If the new lyrics are different from the old ones, you can see the message "Playlist data changed" in the top right corner of the Main Window.
+
+This signals that the data is changed and that you should save it.
+
+When you are done editing and/or searching for lyrics, you can save the new lyrics by selecting the menu ''File'' > ''Save items to MediaCenter'' or press "Ctrl+S" on the keyboard.
