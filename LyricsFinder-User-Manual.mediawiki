@@ -21,7 +21,7 @@ We call this the ''Main Window''.
 The main window has these elements:
 
 * A menu strip along the top
-* A grid with columns
+* A grid with columns showing the current "Playing Now" list
 * An action strip with a couple of buttons on the right
 * A status strip along the bottom
 
@@ -41,7 +41,7 @@ The menu strip has these menus:
 |}
 
 === Grid Columns ===
-The columns in the grid are:
+The columns in the current "Playing Now" list grid are:
 
 {| class="wikitable"
 ! style="text-align:left;" | Column Title !! Function !! Actions
