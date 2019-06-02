@@ -1,9 +1,39 @@
 This page describes the use of the Lyrics Window in LyricsFinder.
 
+[[File:LyricsFinder LyricsWindow.png]]
+
 __TOC__
 
 = Lyrics Window =
-
 The lyrics window opens when clicking in a songs' "Lyrics" column.
 
 It is used to edit the selected song's lyric and/or search for other lyrics in the different lyric services.
+
+== Start Window ==
+When opened, a window like the one at top of this page is displayed.
+
+Here you can edit the lyric and it is saved when closing the window by clicking the "Close" button or pressing the "Esc" key.
+
+== Search ==
+You can search for other lyrics - and maybe better - by clicking the "Search" button.
+
+This will open a search window to the left, showing the search processing, like this:
+
+[[File:LyricsFinder LyricsWindow Search.png]]
+
+Depending on how many lyric services you have activated and how many lyrics are found, the search may take a while.
+
+You cannot edit the lyrics in the left search window, but you can switch between the found lyrics using the left and right arrow keys.
+
+When a suitable lyric is displayed, you can exit the search window.
+
+You are then asked if you want to replace the lyric in the window to the right with the selected found lyric on the left - and if you agree, this is done and the search window closes.
+
+You can now edit the new lyric before committing it to the song by closing the lyrics window and confirm the new lyric.
+
+= Saving the Changes =
+If the new lyric is different from the one before you opened the lyrics window, you can now see the message "Playlist data changed" in the top right corner of the Main Window.
+
+This signals that the data is changed and that you should save it.
+
+When you are done editing and/or searching for lyrics, you can save the new lyrics by selecting the menu ''File'' > ''Save items to MediaCenter'' or press "Ctrl+S" on the keyboard.
