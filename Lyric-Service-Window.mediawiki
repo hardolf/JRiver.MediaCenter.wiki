@@ -1,8 +1,28 @@
 This page describes the use of the Lyric Service Window in LyricsFinder.
 
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_LyricServicesWindow.png]]
+
+__TOC__
+
 __TOC__
 
 = Lyric Service Window =
 The lyric service window opens when clicking the Tools > Lyric services menu.
 
 It is used to activate or deactivate the different lyric services and the order they are used in the lyric searches.
+
+Your choices are saved when closing the window by clicking the "Close" button or pressing the "Esc" key.
+
+== Service List Panel ==
+In the list panel you can activate or deactivate lyric services by clicking the cell in the left column named "Active" - or by pressing the "Space" key on the keyboard.
+
+You can change the selected service's position relative to the other services by clicking on the two buttons in the right side of the list panel.<br />
+If you put a service on the top of the list, this service will be used first in a manual or automatic search.<br />
+In the case of the automatic search, if the first service finds a lyric, this lyric will be the one chosen for the song.
+
+== Service Information Panel ==
+In the bottom panel the information on the selected lyric service is displayed.
+
+The information is read from the service's configuration file(s) in the Media Center plug-in folder, e.g. "MusiXmatchService.dll.config" and "MusiXmatchService.dll.private.config".
+
+Not all services have a "...private.config" file, only those with service access restrictions like user ID and/or token.
