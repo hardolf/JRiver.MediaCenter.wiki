@@ -106,3 +106,9 @@ If the new lyrics are different from the old ones, you can see the message "Play
 This signals that the data is changed and that you should save it.
 
 When you are done editing and/or searching for lyrics, you can save the new lyrics by selecting the menu ''File'' > ''Save items to MediaCenter'' or press "Ctrl+S" on the keyboard.
+
+The lyrics are not committed to the songs' files before you do this.
+
+= Exiting LyricsFinder =
+When exiting the LyricsFinder standalone program, you are warned if any modified lyrics are not saved.<br />
+No such safety mechanism is available when the LyricsFinder is used as a plug-in, so when you close the JRiver Media Center without saving, the modified lyrics are '''not''' committed to the songs' files!
