@@ -32,7 +32,7 @@ There are "normal" configuration files and "private" ones, the latter containing
 |- 
 | LyricsFinderCore.dll.config          || Main configuration file for both plug-in and standalone program.<br />Here you configure the behavior of LyricsFinder and the logging.
 |- 
-| LyricsFinderCore.dll.private.config  || Private settings for connection to your JRiver Media Center.
+| LyricsFinderCore.dll.private.config  || Private settings for connection to your JRiver Media Center.<br />E.g. Media Center access key, user name and password for the Media Network service.
 |-
 | LyricsFinderExe.exe.config           || The only setting here is for debugging purposes, you may never need it.
 |-
