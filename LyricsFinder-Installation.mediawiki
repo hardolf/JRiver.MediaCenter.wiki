@@ -22,7 +22,22 @@ Follow these steps:
 # If installing the plug-in, the JRiver Media Center should not be running
 # Run the Setup.exe file
 
+= Before First Start =
+Before starting the Media Center with the LyricsFinder plug-in or the standalone version of LyricsFinder, you must configure both the Media Center and the LyricsFinder.<br />
+Otherwise the LyricsFinder will not be able to connect with the Media Center, nor will the lyric services function as expected.
+
+See the next section for configuration.
+
 = Configuration =
+
+== Media Center ==
+You must enable the Media Network in the Options window in Media Center (Ctrl+O or menu Tools > Options).
+
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_MediaCenter_Access_600x503.png]]
+
+Make a note of the '''Access Key''' and the '''Username''' and '''Password''' - you'll need those later on.
+
+== LyricsFinder ==
 The configuration of the LyricsFinder is done by editing a small number of configuration files.<br />
 They are all placed in the LyricsFinder installation folder and you should have a bit of developing experience to change them correctly.<br />
 There are "normal" configuration files and "private" ones, the latter containing information that others may not see, e.g. when publishing the source code to the GitHub.
@@ -30,13 +45,22 @@ There are "normal" configuration files and "private" ones, the latter containing
 {| class="wikitable"
 ! style="text-align:left;" | Configuration File !! Functions
 |- 
-| LyricsFinderCore.dll.config          || Main configuration file for both plug-in and standalone program.<br />Here you configure the behavior of LyricsFinder and the logging.
+| LyricsFinderCore.dll.config           || Main configuration file for both plug-in and standalone program.<br />Here you configure the behavior of LyricsFinder and the logging.
 |- 
-| LyricsFinderCore.dll.private.config  || Private settings for connection to your JRiver Media Center.<br />E.g. Media Center access key, user name and password for the Media Network service.
+| LyricsFinderCore.dll.private.config * || Private settings for connection to your JRiver Media Center.<br />E.g. Media Center access key, user name and password for the Media Network service.
 |-
-| LyricsFinderExe.exe.config           || The only setting here is for debugging purposes, you may never need it.
+| LyricsFinderExe.exe.config            || The only setting here is for debugging purposes, you may never need it.
 |-
-| Lyric Service configuration files,<br />e.g. "MusiXmatchService.dll.config"                    || Settings for the lyric service name, company and connection as well as the credit note format<br />(the text to be placed at the end of the found lyrics).
+| Lyric Service configuration files<br />E.g. "MusiXmatchService.dll.config"                    || Settings for the lyric service name, company and connection as well as the credit note format<br />(the text to be placed at the end of the found lyrics).
 |-
-| Private Lyric Service configuration files,<br />e.g. "MusiXmatchService.dll.private.config"    || Private settings for the lyric service, like user ID and/or token.
+| Private Lyric Service configuration files<br />E.g. "MusiXmatchService.dll.private.config" *  || Private settings for the lyric service, like user ID and/or token.
 |}
+
+*) The manual editing of the private configuration files will probably not be necessary in a future release, they will be done during installation or during the first start.
+
+= First Start =
+If you have installed the LyricsFinder as a plug-in, it should be readily available under the "Services & plug-ins" menu in the left navigation pane of Media Center.
+
+I not, try to show it using the Options window:
+
+[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_MediaCenter_Plugin_Show_600x503.png]]
