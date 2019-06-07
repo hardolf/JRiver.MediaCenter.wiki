@@ -11,7 +11,7 @@ The GitHub repository also includes a wiki and a project page for bug reporting 
 Before the installation, you must make a couple of decisions:
 
 * Full or custom installation? i.e. plug-in, standalone and documentation - or just some of them?
-* If more than one JRiver Media Center is installed, which one should have the plug-in? (like in "Highlander": "''There can be only one''")
+* If more than one JRiver Media Center is installed, which one should have the plug-in? (like they say in "Highlander": "''There can be only one''")
 
 Follow these steps:
 
@@ -83,10 +83,10 @@ A window will pop up where you can set these Media Center connection parameters:
 * Authorization password
 * Web service (MCWS) URL
 
-All these parameters can be found and set up during the ''Media Center'' setup as described above.
+All these parameters can be found and set up during the initial ''Media Center'' setup as described above.<br />
+After this first configuration, the parameters can be changed from the menu ''Tools'' > ''MC connection''.
 
+Before finding lyrics for the first time, the lyric services must be set up.<br />
 The configuration of the lyric services can be done from a Lyric Service Window, when you click the menu ''Tools'' > ''Lyric services''.
 
 [[Lyric Service Window | Look here for details on the Lyrics Service Window]]
-
-After this first configuration, the parameters can be changed from the menu ''Tools'' > ''MC connection''.
