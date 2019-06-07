@@ -4,12 +4,12 @@ This page describes the use of the Lyric Service Window in LyricsFinder.
 
 __TOC__
 
-__TOC__
-
 = Lyric Service Window =
-The lyric service window opens when clicking the Tools > Lyric services menu.
+The lyric service window opens when clicking the ''Tools'' > ''Lyric'' services menu.
 
 It is used to activate or deactivate the different lyric services and the order they are used in the lyric searches.
+
+You can also edit the ''private'' configuration parts, like the ''Token'' and/or the ''User ID''.
 
 Your choices are saved when closing the window by clicking the "Close" button or pressing the "Esc" key.
 
@@ -23,6 +23,9 @@ In the case of the automatic search, if the first service finds a lyric, this ly
 == Service Information Panel ==
 In the bottom panel the information on the selected lyric service is displayed.
 
-The information is read from the service's configuration file(s) in the Media Center plug-in folder, e.g. "MusiXmatchService.dll.config" and "MusiXmatchService.dll.private.config".
+The information is read from the service's configuration files in the LyricsFinder data folder (%USERPROFILE%\Documents\LyricsFinder\), e.g. "MusiXmatchService.dll.config" and "MusiXmatchService.dll.private.config".
 
-Not all services have a "...private.config" file, only those with service access restrictions like user ID and/or token.
+Not all services have a "...private.config" file, only those with service access restrictions like the ''Token'' and/or the ''User ID''.
+
+The private configuration file content is displayed in text boxes with borders and they may be changed there.<br />
+When you close the window or select another lyric service in the list, you are asked if you want to save the changes.
