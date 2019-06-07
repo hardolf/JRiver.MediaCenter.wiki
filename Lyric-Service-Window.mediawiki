@@ -27,5 +27,5 @@ The information is read from the service's configuration files in the LyricsFind
 
 Not all services have a "...private.config" file, only those with service access restrictions like the ''Token'' and/or the ''User ID''.
 
-The private configuration file content is displayed in text boxes with borders and they may be changed there.<br />
+The private configuration file content is displayed in text boxes with borders and it may be changed there.<br />
 When you close the window or select another lyric service in the list, you are asked if you want to save the changes.
