@@ -61,9 +61,10 @@ There are "normal" configuration files and "private" ones, the latter containing
 | Private Lyric Service configuration files<br />E.g. "MusiXmatchService.dll.private.config" *  || Private settings for the lyric service, like user ID and/or token.
 |}
 
-Note *):
-From v1.1.0, the manual editing of the private configuration files is not necessary, as they are configured in the LyricsFinder during the first start.<br />
-If upgrading from an earlier version to v1.1.0 or newer, the private configuration files will automatically be moved from the application folder to the data folder.
+ *) From version 1.1.0, the manual editing of the private configuration files is not necessary, 
+ as they are configured in the LyricsFinder during the first start.
+ If upgrading from an earlier version to v1.1.0 or newer, the private configuration files will 
+ automatically be moved from the application folder to the data folder.
 
 = First Start =
 If you have installed the LyricsFinder as a plug-in, it should be readily available under the "Services & plug-ins" menu in the left navigation pane of Media Center.
@@ -71,3 +72,15 @@ If you have installed the LyricsFinder as a plug-in, it should be readily availa
 I not, try to show it using the Options window:
 
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_MediaCenter_Plugin_Show_600x503.png]]
+
+== First Configuration ==
+As mentioned earlier, the configuration of the private configuration files is done in LyricsFinder at the first start from version 1.1.0.
+
+A window will pop up where you can set these Media Center connection parameters:
+
+* Access key
+* Authorization username
+* Authorization password
+* Web service (MCWS) URL
+
+All these parameters can be found and set up during the ''Media Center'' setup as described above.
