@@ -84,3 +84,6 @@ A window will pop up where you can set these Media Center connection parameters:
 * Web service (MCWS) URL
 
 All these parameters can be found and set up during the ''Media Center'' setup as described above.
+
+After this first configuration, the parameters can be changed from the menu ''Tools'' > ''MC connection''.
+
