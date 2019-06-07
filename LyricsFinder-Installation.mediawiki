@@ -85,5 +85,8 @@ A window will pop up where you can set these Media Center connection parameters:
 
 All these parameters can be found and set up during the ''Media Center'' setup as described above.
 
-After this first configuration, the parameters can be changed from the menu ''Tools'' > ''MC connection''.
+The configuration of the lyric services can be done from a Lyric Service Window, when you click the menu ''Tools'' > ''Lyric services''.
 
+[[Lyric Service Window | Look here for details on the Lyrics Service Window]]
+
+After this first configuration, the parameters can be changed from the menu ''Tools'' > ''MC connection''.
