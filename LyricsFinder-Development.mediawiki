@@ -17,17 +17,23 @@ All private settings are kept in private configuration files.
 
 * Examples: "App.private.config", "LyricsFinderCore.dll.private.config", "ApiseedsService.dll.private.config"
 
+These private configuration files are located here:
+
+'''%USERPROFILE%\Documents\LyricsFinder\'''
+
 In each project that needs private settings, there is also a "App.template.config" file to show you the information, you must enter yourself.
 
-You can safely enter your own settings into the "App.private.config" files - they will not be pushed to the repository.
+On the first start, if LyricsFinder cannot find private configuration files, they are created by copying the template file(s) to the above folder.<br />
+From v1.1.0, the parameters in the private configuration files can all be modified from the LyricsFinder GUI.
 
-Therefore, it is '''important, that you don't remove the "App.private.config" line in the ".ignore" file in your ".gis" folder!'''
+You can safely enter your own settings into the "App.private.config" files - they will not be pushed to the repository.<br />
+Therefore, it is important, that you don't remove the "App.private.config" line in the ".ignore" file in your ".gis" folder!
 
 = Solution Projects =
-The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" subfolder:
+The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" subfolder (except for the last two):
 
 {| class="wikitable"
-! style="text-align:left;" | Name !! Comments
+! style="text-align:left; font-size:small" | Name !! Comments
 |- 
 | LyricsFinderCore   || This is where the user interface is and all the action takes place.<br />The class is a WinForms UserControl.
 |-
@@ -50,7 +56,7 @@ The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" 
 Currently there are these lyric service projects in the solution in the "/LyricsFinder/LyricServices/" folder:
 
 {| class="wikitable"
-! style="text-align:left;" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
+! style="text-align:left; font-size:small" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
 |- 
 | ApiseedsService   || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || No user ID required, token required, may be obtained from the documentation site.
 |-
@@ -60,3 +66,15 @@ Currently there are these lyric service projects in the solution in the "/Lyrics
 |-
 | Stands4Service     || STANDS4 Lyrics.com || https://www.lyrics.com/ || https://www.abbreviations.com/api.php || https://www.abbreviations.com/services/v2/lyrics.php || Limit of 100 requests per day under the free plan.<br />Paid plans are available. || User ID and token required, may be obtained from the documentation site.
 |}
+
+More lyric services may be added in future versions, and they are easily added to the LyricsFinder.
+
+Each lyric service project can be developed independently from the LyricsFinder GUI.<br />
+You can use the unit test class in the lyric service project to test it against the public lyric service it is targeting.
+
+As noted in the ''Solution Projects'' table above, the lyric service assemblies are loaded at runtime as plug-ins, i.e. there are no ''hard'' references in other projects to the lyrics service assembly.<br />
+All that is needed for LyricsFinder to find and use a new lyric service, is for the assembly to exist in the same application folder as LyricsFinder itself.<br />
+This is also contributing to the independent development of them.
+
+All the lyrics service projects' main classes are decendents of ''AbstractLyricService'' in the ''LyricsFinderCore'' assembly.<br />
+The ''AbstractLyricService'' is handling most of the processing of the found lyrics and communicating these search results to the GUI.
