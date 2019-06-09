@@ -112,3 +112,9 @@ The lyrics are not committed to the songs' files before you do this.
 = Exiting LyricsFinder =
 When exiting the LyricsFinder standalone program, you are warned if any modified lyrics are not saved.<br />
 No such safety mechanism is available when the LyricsFinder is used as a plug-in, so when you close the JRiver Media Center without saving, the modified lyrics are '''not''' committed to the songs' files!
+
+= Updates =
+The LyricsFinder checks from time to time if any new releases are available and will tell you so, if this is the case.
+
+You can set the update check interval from the menu ''Tools'' > ''Options''.<br />
+You can set it to check each xx number of days or at each LyricsFinder start - or disable the update checks entirely.
