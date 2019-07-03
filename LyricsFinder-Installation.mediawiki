@@ -54,7 +54,7 @@ From version 1.2 and onwards, configuration is concentrated on these files:
 |-
 | LyricsFinderExe.exe.config   || The only setting here is for debugging purposes, you may never need it.<br />The file is located in the application folder.
 |-
-| LyricsFinder.xml             || All settings/options for the LyricsFinder and the lyric services<br />(e.g. name, company and connection as well as the credit note format (the text to be placed at the end of the found lyrics).<br />The file is located in the data folder.
+| LyricsFinder.xml             || All settings/options for the LyricsFinder and the lyric services,<br />e.g. name, company and connection as well as the credit note format (the text to be placed at the end of the found lyrics).<br />The file is located in the data folder.
 |-
 | Log4net.Plugin.xml           || Logging settings for the LyricsFinder plugin for the Media Center.<br />The file is located in the data folder.
 |-
