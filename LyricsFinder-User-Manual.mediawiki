@@ -31,13 +31,13 @@ The elements are described in the following.
 The menu strip has these menus:
 
 {| class="wikitable"
-! style="text-align:left;" | Menu !! Functions                                                            || Comments
+! style="text-align:left;" | Menu !! Functions   || Comments
 |- 
-| File                            || Reconnect to Media Center<br />Save found lyrics to the songs' tags  || Reconnects and reads the "Playing Now" list again.<br />Only tested om MP3 files!
+| File                            || Reload current playlist<br />Select playlist<br />Save items to MediaCenter || Reconnects to Media Center and reads the "Playing Now" list again.<br />Select another playlist from the Media Center<br />Save the found or changed lyrics to the item songs' tags, please note: only tested om MP3 files!
 |- 
-| Tools                           || Start/Stop search all<br />Lyric services<br />Show logs folder      || Same as the action button with the same name.<br />Opens a window where you can activate the lyric services and their order in the search.<br />Opens a windows file explorer in the logs folder (%USERPROFILE%\Documents\LyricsFinder\).
+| Tools                           || Start/Stop search all<br />Start/Stop play<br />Lyric services<br />Options<br />Show logs folder || Same as the action button with the same name<br />Start or stop playing<br />Opens a window where you can activate the lyric services and their order in the search<br />Opens an options window where you can change settings<br />Opens a windows file explorer in the data/logs folder (%USERPROFILE%\Documents\LyricsFinder\)
 |-
-| Help                            || Help contents<br />About LyricsFinder                                || Displays this wiki page.<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document.
+| Help                            || Help contents<br />Look for updates<br />About LyricsFinder  || Displays this wiki page<br />Checks the releases page if there new versions of LyricsFinder available<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document
 |}
 
 === Grid Columns ===
