@@ -13,6 +13,10 @@ You can also edit the ''private'' configuration parts, like the ''Token'' and/or
 
 Your choices are saved when closing the window by clicking the "Close" button or pressing the "Esc" key.
 
+Currently there are these lyric services in LyricsFinder:
+
+[[Lyric Service List]]
+
 == Service List Panel ==
 In the list panel you can activate or deactivate lyric services by clicking the cell in the left column named "Active" - or by pressing the "Space" key on the keyboard.
 
