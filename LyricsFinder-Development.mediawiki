@@ -36,21 +36,11 @@ The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" 
 |}
 
 = Lyric Service Projects =
-Currently there are these lyric service projects in the solution in the "/LyricsFinder/LyricServices/" folder:
+Currently there are these lyric services in LyricsFinder:
 
-{| class="wikitable"
-! style="text-align:left; font-size:small" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
-|- 
-| ApiseedsService   || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || No user ID required, token required, may be obtained from the documentation site.
-|- 
-| AZLyrics           || AZLyricsService || https://azlyrics.com/ || &nbsp; || https://search.azlyrics.com/search.php || None || No user ID or token required.<br />This service is best suited to manual searches, otherwise there is a risk of temporary banning of your IP address.
-|-
-| ChartLyricsService || Chart Lyrics || http://www.chartlyrics.com || http://api.chartlyrics.com/ || http://api.chartlyrics.com/apiv1.asmx?WSDL || None || No user ID or token required.
-|-
-| MusiXmatchService  || Musixmatch API || http://www.musixmatch.com/ || https://developer.musixmatch.com/documentation || http://api.musixmatch.com/ws/1.1/ || Only the first 30% of the found lyric text is returned under the free plan.<br />Paid plans are available. || No user ID required, token required, may be obtained from: https://developer.musixmatch.com/signup.
-|-
-| Stands4Service     || STANDS4 Lyrics.com || https://www.lyrics.com/ || https://www.abbreviations.com/api.php || https://www.abbreviations.com/services/v2/lyrics.php || Limit of 100 requests per day under the free plan.<br />Paid plans are available. || User ID and token required, may be obtained from the documentation site.
-|}
+[[Lyric Service List]]
+
+These lyric service projects are in the solution in the "/LyricsFinder/LyricServices/" folder.
 
 More lyric services may be added in future versions, and they are easily added to the LyricsFinder.
 
