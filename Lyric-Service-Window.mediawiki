@@ -23,9 +23,7 @@ In the case of the automatic search, if the first service finds a lyric, this ly
 == Service Information Panel ==
 In the bottom panel the information on the selected lyric service is displayed.
 
-The information is read from the service's configuration files in the LyricsFinder data folder (%USERPROFILE%\Documents\LyricsFinder\), e.g. "MusiXmatchService.dll.config" and "MusiXmatchService.dll.private.config".
+The information is read from the LyricsFinder.xml file in the LyricsFinder data folder (%USERPROFILE%\Documents\LyricsFinder\).
 
-Not all services have a "...private.config" file, only those with service access restrictions like the ''Token'' and/or the ''User ID''.
-
-The private configuration file content is displayed in text boxes with borders and it may be changed there.<br />
+The editable content is displayed in text boxes with borders and it may be changed there.<br />
 When you close the window or select another lyric service in the list, you are asked if you want to save the changes.
