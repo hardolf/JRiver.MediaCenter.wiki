@@ -85,6 +85,10 @@ The lyric service window opens when clicking the ''Tools'' > ''Lyric services'' 
 
 It is used to activate or deactivate the different lyric services and the order they are used in the lyric searches.
 
+Currently there are these lyric services in LyricsFinder:
+
+[[Lyric Service List]]
+
 [[Lyric Service Window | Look here for details on the Lyrics Service Window]]
 
 = Automatic Search =
