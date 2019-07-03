@@ -23,7 +23,7 @@ Follow these steps:
 # Run the Setup.exe file
 
 = Before First Start =
-Before starting the Media Center with the LyricsFinder plug-in or the standalone version of LyricsFinder, you must configure both the Media Center and the LyricsFinder.<br />
+Before starting the Media Center with the LyricsFinder plug-in or the standalone version of LyricsFinder, you must configure the Media Center.<br />
 Otherwise the LyricsFinder will not be able to connect with the Media Center, nor will the lyric services function as expected.
 
 See the next section for configuration.
@@ -31,7 +31,7 @@ See the next section for configuration.
 = Configuration =
 
 == LyricsFinder Data Folder ==
-LyricsFinder places all configuration files, log files etc. in this folder on the target machine:
+LyricsFinder places configuration data, log files etc. in this folder on the target machine:
 
 '''%USERPROFILE%\Documents\LyricsFinder\'''
 
@@ -43,28 +43,23 @@ You must enable the Media Network in the Options window in Media Center (Ctrl+O 
 Make a note of the '''Access Key''' and the '''Username''' and '''Password''' - you'll need those later on.
 
 == LyricsFinder ==
-The configuration of the LyricsFinder is done by editing a small number of configuration files.<br />
-They are all placed in the LyricsFinder data folder (see above) and you should have a bit of developing experience to change them correctly, if you choose to do so manually.<br />
-There are "normal" configuration files and "private" ones, the latter containing information that others may not see, e.g. when publishing the source code to the GitHub.
+Prior to version 1.2, the configuration of the LyricsFinder was done by editing a number of individual configuration files.<br />
+
+From version 1.2 and onwards, configuration is concentrated on these files:
 
 {| class="wikitable"
 ! style="text-align:left;" | Configuration File !! Functions
 |- 
-| LyricsFinderCore.dll.config           || Main configuration file for both plug-in and standalone program.<br />Here you configure the behavior of LyricsFinder and the logging.
-|- 
-| LyricsFinderCore.dll.private.config * || Private settings for connection to your JRiver Media Center.<br />E.g. Media Center access key, user name and password for the Media Network service.
+| LyricsFinderCore.dll.config  || Main configuration file for both plug-in and standalone program.<br />Here you configure the location of the LyricsFinder data folder.<br />The file is located in the application folder.
 |-
-| LyricsFinderExe.exe.config            || The only setting here is for debugging purposes, you may never need it.
+| LyricsFinderExe.exe.config   || The only setting here is for debugging purposes, you may never need it.<br />The file is located in the application folder.
 |-
-| Lyric Service configuration files<br />E.g. "MusiXmatchService.dll.config"                    || Settings for the lyric service name, company and connection as well as the credit note format<br />(the text to be placed at the end of the found lyrics).
+| LyricsFinder.xml             || All settings/options for the LyricsFinder and the lyric services<br />(e.g. name, company and connection as well as the credit note format (the text to be placed at the end of the found lyrics).<br />The file is located in the data folder.
 |-
-| Private Lyric Service configuration files<br />E.g. "MusiXmatchService.dll.private.config" *  || Private settings for the lyric service, like user ID and/or token.
+| Log4net.Plugin.xml           || Logging settings for the LyricsFinder plugin for the Media Center.<br />The file is located in the data folder.
+|-
+| Log4net.Standalone.xml       || Logging settings for the LyricsFinder standalone program.<br />The file is located in the data folder.
 |}
-
- *) From version 1.1.0, the manual editing of the private configuration files is not necessary, 
- as they are configured in the LyricsFinder during the first start.
- If upgrading from an earlier version to v1.1.0 or newer, the private configuration files will 
- automatically be moved from the application folder to the data folder.
 
 = First Start =
 If you have installed the LyricsFinder as a plug-in, it should be readily available under the "Services & plug-ins" menu in the left navigation pane of Media Center.
@@ -74,7 +69,7 @@ I not, try to show it using the Options window:
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_MediaCenter_Plugin_Show_600x503.png]]
 
 == First Configuration ==
-As mentioned earlier, the configuration of the private configuration files is done in LyricsFinder at the first start from version 1.1.0.
+As mentioned earlier, the configuration is done in LyricsFinder at the first start from version 1.2.
 
 A window will pop up where you can set these Media Center connection parameters:
 
@@ -85,6 +80,17 @@ A window will pop up where you can set these Media Center connection parameters:
 
 All these parameters can be found and set up during the initial ''Media Center'' setup as described above.<br />
 After this first configuration, the parameters can be changed from the menu ''Tools'' > ''MC connection''.
+
+You will also see these configuration options:
+
+* Maximum connection attempts
+* Maximum queue length
+* Update check interval in days
+* Delay between searches
+* No lyrics search filter
+* Mouse move: open lyrics form
+
+There are tooltips available to guide you through the configuration - or you may simply accept the defaults.
 
 Before finding lyrics for the first time, the lyric services must be set up.<br />
 The configuration of the lyric services can be done from a Lyric Service Window, when you click the menu ''Tools'' > ''Lyric services''.
