@@ -15,4 +15,8 @@ Currently there are these lyric services in LyricsFinder:
 | Stands4Service     || STANDS4 Lyrics.com || https://www.lyrics.com/ || https://www.abbreviations.com/api.php || https://www.abbreviations.com/services/v2/lyrics.php || Limit of 100 requests per day under the free plan.<br />Paid plans are available. || User ID and token required, may be obtained from the documentation site.
 |}
 
+'''Please note:'''
+For the lyric services where the table column "Comments" states that a Token and/or User ID is required, '''you must contact the Web site yourself to obtain the required information'''.
+Until you do that, the lyric service cannot be used in LyricsFinder.
+
 More lyric services may be added in future versions, and they are easily added to the LyricsFinder.
