@@ -49,6 +49,8 @@ These hot keys are always available when using the LyricsFinder, standalone or p
 |- 
 | Alt + S            || Search for lyrics
 |- 
+| Ctrl + A           || Mark all text
+|- 
 | Ctrl + Z           || Undo
 |- 
 | Esc                || Close the dialog window<br />You may be asked whether to replace the current lyric with the found lyric
