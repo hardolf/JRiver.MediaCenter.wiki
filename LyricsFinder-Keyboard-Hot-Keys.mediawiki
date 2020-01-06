@@ -5,7 +5,7 @@ Most functions in LyricsFinder may be activated from the keyboard using hot keys
 
 The hot keys can be used in all windows when used as standalone LyricsFinder.
 
-When used as a Media Center plug-in, though, the Media Center host program disables the use of hot keys in the LyricsFinder [[#Main Window | Main Window]].
+When used as a Media Center plug-in, though, the Media Center host program disables the use of hot keys in the LyricsFinder Main Window.
 In the LyricsFinder dialogs, the hot keys are enabled.
 
 = Main Window =
