@@ -122,3 +122,16 @@ The LyricsFinder checks from time to time if any new releases are available and 
 
 You can set the update check interval from the menu ''Tools'' > ''Options''.<br />
 You can set it to check each xx number of days or at each LyricsFinder start - or disable the update checks entirely.
+
+= Appendix =
+
+== Keyboard hot keys ==
+
+Most functions in LyricsFinder may be activated from the keyboard using hot keys, in addition to the mouse.
+
+The hot keys can be used in all windows when used as standalone LyricsFinder.
+
+When used as a Media Center plug-in, though, the Media Center host program disables the use of hot keys in the LyricsFinder Main Window.
+In the LyricsFinder dialogs, the hot keys are always enabled.
+
+[[ LyricsFinder keyboard hot keys | You can find a list of keyboard hot keys here]].
