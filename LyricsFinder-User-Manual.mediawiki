@@ -134,4 +134,4 @@ The hot keys can be used in all windows when used as standalone LyricsFinder.
 When used as a Media Center plug-in, though, the Media Center host program disables the use of hot keys in the LyricsFinder Main Window.
 In the LyricsFinder dialogs, the hot keys are always enabled.
 
-[[ LyricsFinder keyboard hot keys | You can find a list of keyboard hot keys here]].
+[[ LyricsFinder Keyboard Hot Keys | You can find a list of keyboard hot keys here]].
