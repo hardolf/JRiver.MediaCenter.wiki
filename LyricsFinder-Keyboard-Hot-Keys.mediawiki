@@ -5,7 +5,7 @@ Most functions in LyricsFinder may be activated from the keyboard using hot keys
 
 The hot keys can be used in all windows when used as standalone LyricsFinder.
 
-When used as a Media Center plug-in, though, the Media Center host program disables the use of hot keys in the LyricsFinder Main Window.
+When used as a Media Center plug-in, though, the Media Center host program disables the use of hot keys in the LyricsFinder [[#Main Window | Main Window]].
 In the LyricsFinder dialogs, the hot keys are enabled.
 
 = Main Window =
@@ -13,33 +13,33 @@ These hot keys are only available when using the standalone LyricsFinder:
 {| class="wikitable"
 ! style="text-align:left;" | Hot key !! Function
 |- 
-| Alt + A || Open the "About" window
+| Alt + A || Open the "About" dialog window
 |- 
-| Alt + F || Open File menu
+| Alt + F || Open the File menu
 |- 
-| Alt + H || Open Help menu
+| Alt + H || Open the Help menu
 |- 
-| Alt + L || Edit selected lyric
+| Alt + L || Edit the lyric for the selected item
 |- 
-| Alt + O || Open Options dialog
+| Alt + O || Open the Options dialog
 |- 
-| Alt + R || Reload current list from Media Center
+| Alt + R || Reload the current list from Media Center
 |- 
 | Alt + S || Automatic lyrics search for all items in the list
 |- 
-| Alt + T || Open Tools menu
+| Alt + T || Open the Tools menu
 |- 
 | Alt + U || Look for updates
 |- 
-| Alt + Y || Open Lyric services dialog
+| Alt + Y || Open the Lyric services dialog
+|- 
+| Ctrl + P<br />or Space   || Start / pause playing the selected item
 |- 
 | Enter   || Start / stop playing the selected item
 |- 
 | Esc     || Close the LyricsFinder standalone program<br />You may be asked to save the data
 |- 
 | F1      || Open the LyricsFinder User Manual Web page
-|- 
-| Space   || Start / pause playing the selected item
 |}
 
 = Lyrics Window =
@@ -47,28 +47,47 @@ These hot keys are always available when using the LyricsFinder, standalone or p
 {| class="wikitable"
 ! style="text-align:left;" | Hot key !! Function
 |- 
+| Alt + E            || Open the Edit menu
+|- 
+| Alt + H            || Open the Help menu
+|- 
 | Alt + S            || Search for lyrics
 |- 
-| Ctrl + A           || Mark all text
+| Alt + T            || Open the Tools menu
+|- 
+| Ctrl + A           || Mark/select all text
+|- 
+| Ctrl + C           || Copy the selected text to the clipboard
+|- 
+| Ctrl + P           || Start / pause playing the selected item
+|- 
+| Ctrl + V           || Paste the clipboard at the current cursor position<br />or replacing any selected text
+|- 
+| Ctrl + X           || Cut the selected text to the clipboard
+|- 
+| Ctrl + Y           || Redo
 |- 
 | Ctrl + Z           || Undo
 |- 
+| Delete             || Delete the marked text
+|- 
 | Esc                || Close the dialog window<br />You may be asked whether to replace the current lyric with the found lyric
+|- 
+| F7                 || Toggle the lyric spell check on or off
 |- 
 | Left / Right arrow || In text box: left / right<br />In search window when track bar has focus: move between found lyrics results
 |}
-In addition, the normal editing keys are available.
 
 = Lyric Service Window =
 These hot keys are always available when using the LyricsFinder, standalone or plugin:
 {| class="wikitable"
 ! style="text-align:left;" | Hot key !! Function
 |- 
-| End             || Move selection to the last service
+| End             || Move the selection to the last service
 |- 
 | Esc             || Close the dialog window<br />You may be asked to save the data
 |- 
-| End             || Move selection to the first service
+| Home            || Move the selection to the first service
 |- 
 | Tab / Shift Tab || Move to the next / previous edit text box
 |- 
