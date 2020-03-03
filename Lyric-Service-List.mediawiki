@@ -7,7 +7,7 @@ Currently there are these lyric services in LyricsFinder:
 | ApiseedsService    || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || No user ID required, token required, may be obtained from the documentation site.
 |- 
 | AZLyrics           || AZLyricsService || https://azlyrics.com/ || &nbsp; || https://search.azlyrics.com/search.php || None || No user ID or token required.<br />This service is best suited to manual searches, otherwise there is a risk of temporary banning of your IP address.<br />
-If you experience the HTTP error 403 (Forbidden), you could try the AZLyrics site in a browser (https://azlyrics.com/)and tick the checkbox telling the site that you are no robot.
+If you experience the HTTP error 403 (Forbidden), you could try the AZLyrics site in a browser (https://azlyrics.com/) and tick the checkbox telling the site that you are no robot.
 |-
 | ChartLyricsService || Chart Lyrics || http://www.chartlyrics.com || http://api.chartlyrics.com/ || http://api.chartlyrics.com/apiv1.asmx?WSDL || None || No user ID or token required.
 |-
