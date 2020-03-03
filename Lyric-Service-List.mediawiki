@@ -1,8 +1,8 @@
 
 Currently there are these lyric services in LyricsFinder:
 
-{| class="wikitable"
-! style="text-align:left; font-size:small" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
+{| class="wikitable" style="font-size:small;"
+! style="text-align:left;" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
 |- 
 | ApiseedsService    || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || No user ID required, token required, may be obtained from the documentation site.
 |- 
