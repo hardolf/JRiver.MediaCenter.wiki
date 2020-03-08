@@ -51,5 +51,10 @@ As noted in the ''Solution Projects'' table above, the lyric service assemblies 
 All that is needed for LyricsFinder to find and use a new lyric service, is for the assembly to exist in the same application folder as LyricsFinder itself.<br />
 This is also contributing to the independent development of them.
 
+The loose coupling between the LyricsFinder and the lyric services has a minor drawback, you should be aware of as a developer:<br />
+When you have added a new lyric service project to the solution in the "/LyricsFinder/LyricServices/" folder in Visual Studio, it is important that you make the LyricsFinderExe and LyricsFinderPlugin projects dependent on the new lyric service project.<br />
+Otherwise the new lyric service assembly will not be placed among the other lyric services when building the solution.<br />
+This is done in Visual Studio using the "Project Dependencies..." menu item in the LyricsFinder solution context menu.
+
 All the lyrics service projects' main classes are decendents of ''AbstractLyricService'' in the ''LyricsFinderCore'' assembly.<br />
 The ''AbstractLyricService'' is handling most of the processing of the found lyrics and communicating these search results to the GUI.
