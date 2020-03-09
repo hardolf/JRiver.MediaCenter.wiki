@@ -1,6 +1,6 @@
 This page describes the use of the Lyrics Window in LyricsFinder.
 
-[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_LyricsWindow.png]]
+<img src="https://raw.githubusercontent.com/hardolf/JRiver.MediaCenter/master/Images/LyricsFinder_LyricsWindow.png">
 
 __TOC__
 
@@ -9,10 +9,19 @@ The lyrics window opens when clicking in a songs' "Lyrics" column.
 
 It is used to edit the selected song's lyric and/or search for other lyrics in the different lyric services.
 
-== Start Window ==
+== Editor Window ==
 When opened, a window like the one at top of this page is displayed.
 
 Here you can edit the lyric and it is saved when closing the window by clicking the "Close" button or pressing the "Esc" key.
+
+During editing, you can control the music playback with a start/stop button and a slider at the top of the window.
+
+The Edit menu contains functions for search/replace, undo/redo and several formatting functions.
+
+From the Edit menu you can also enable or disable spell checking and you can select the language to be used.
+
+The available languages are the languages installed in your Windows operating system.
+If, for example, you have an English Windows installation and you want to spell check french songs, you must first install the additional french language on your computer.
 
 == Search ==
 You can search for other lyrics - and maybe better ones - by clicking the "Search" button.<br />
@@ -20,7 +29,7 @@ Before doing that, you may modify the search parameters by changing the Artist, 
 
 The search will open a search window to the left, showing the search processing, like this:
 
-[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_LyricsWindow_Search.png]]
+<img src="https://raw.githubusercontent.com/hardolf/JRiver.MediaCenter/master/Images/LyricsFinder_LyricsWindow_Search.png">
 
 Depending on how many lyric services you have activated and how many lyrics are found, the search may take a while.
 
@@ -38,3 +47,5 @@ If the new lyric is different from the one before you opened the lyrics window, 
 This signals that the data is changed and that you should save it.
 
 When you are done editing and/or searching for lyrics, you can save the new lyrics by selecting the menu ''File'' > ''Save items to MediaCenter'' or press "Ctrl+S" on the keyboard.
+
+
