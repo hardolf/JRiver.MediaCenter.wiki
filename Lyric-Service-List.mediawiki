@@ -1,15 +1,26 @@
 
-Currently there are these lyric services in LyricsFinder:
 
-{| class="wikitable" style="font-size:small;"
+These lyric service clients are currently implemented in the LyricsFinder:
+
+{| class="wikitable" style="font-size:small; width: 100%;"
 ! style="text-align:left;" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
 |- 
 | ApiseedsService    || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || No user ID required, token required, may be obtained from the documentation site.
 |- 
-| AZLyrics           || AZLyricsService || https://azlyrics.com/ || &nbsp; || https://search.azlyrics.com/search.php || None || No user ID or token required.<br />This service is best suited to manual searches, otherwise there is a risk of temporary banning of your IP address.<br />
-If you experience the HTTP error 403 (Forbidden), you could try the AZLyrics site in a browser (https://azlyrics.com/) and tick the checkbox telling the site that you are no robot.
+| AZLyricsService    || AZLyrics     || https://azlyrics.com/ || &nbsp; || https://search.azlyrics.com/search.php || None || No user ID or token required.<br />
+This service is best suited to manual searches, otherwise there is a risk of temporary banning of your IP address.<br />
+If you experience the HTTP error 403 (Forbidden), you could try the AZLyrics site in a browser (https://azlyrics.com/) and tick the checkbox telling the site that you are no robot.<br />
+Also, increase the "Delay between searches" in the Tools > Options menu, e.g. to 3000 milliseconds or more.
+|-
+| CajunLyricsService || CajunLyrics  || https://www.cajunlyrics.com/?page=api || https://www.cajunlyrics.com/?page=api || http://api.cajunlyrics.com || None || No user ID or token required.<br />
+Specializing in cajun music lyrics, mostly in french.<br />
+Added in LyricsFinder v1.3
 |-
 | ChartLyricsService || Chart Lyrics || http://www.chartlyrics.com || http://api.chartlyrics.com/ || http://api.chartlyrics.com/apiv1.asmx?WSDL || None || No user ID or token required.
+|-
+| LololyricsService  || Lololyrics   || http://api.lololyrics.com/ || http://api.lololyrics.com/ || http://api.lololyrics.com/0.5/getLyric || None || No user ID or token required.<br />
+Specializing in lyrics for Electronic music like Dance, House etc.<br />
+Added in LyricsFinder v1.3
 |-
 | MusiXmatchService  || Musixmatch API || http://www.musixmatch.com/ || https://developer.musixmatch.com/documentation || http://api.musixmatch.com/ws/1.1/ || Only the first 30% of the found lyric text is returned under the free plan.<br />Paid plans are available. || No user ID required, token required, may be obtained from: https://developer.musixmatch.com/signup.
 |-
@@ -21,3 +32,5 @@ For the lyric services where the table column "Comments" states that a Token and
 Until you do that, the lyric service cannot be used in LyricsFinder.
 
 More lyric services may be added in future versions, and they are easily added to the LyricsFinder.
+
+See also: https://www.programmableweb.com/apis/directory/
