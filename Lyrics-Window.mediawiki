@@ -20,7 +20,7 @@ The Edit menu contains functions for search/replace, undo/redo and several forma
 
 From the Edit menu you can also enable or disable spell checking and you can select the language to be used.
 
-The available languages are the languages installed in your Windows operating system.
+The available languages are the languages installed in your Windows operating system.<br />
 If, for example, you have an English Windows installation and you want to spell check french songs, you must first install the additional french language on your computer.
 
 == Search ==
