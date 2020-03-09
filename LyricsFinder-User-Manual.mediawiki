@@ -1,6 +1,6 @@
 This page contains the LyricsFinder user manual.
 
-[[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_Main.png|right|600px]]
+<img src="https://raw.githubusercontent.com/hardolf/JRiver.MediaCenter/master/Images/LyricsFinder_Main.png" width="600px">
 
 __TOC__
 
@@ -20,14 +20,14 @@ We call this the ''Main Window''.
 == Main Window Elements ==
 The main window has these elements:
 
-* A menu strip along the top
+* A menu strip with playback controls along the top
 * A grid with columns showing the current "Playing Now" list
 * An action strip with a couple of buttons on the right
 * A status strip along the bottom
 
 The elements are described in the following.
 
-=== Top Menu Strip ===
+=== Top Menu Strip with Playback Controls ===
 The menu strip has these menus:
 
 {| class="wikitable"
@@ -35,10 +35,14 @@ The menu strip has these menus:
 |- 
 | File                            || Reload current playlist<br />Select playlist<br />Save items to MediaCenter || Reconnects to Media Center and reads the "Playing Now" list again.<br />Select another playlist from the Media Center<br />Save the found or changed lyrics to the item songs' tags, please note: only tested om MP3 files!
 |- 
-| Tools                           || Start/Stop search all<br />Start/Stop play<br />Lyric services<br />Options<br />Show logs folder || Same as the action button with the same name<br />Start or stop playing<br />Opens a window where you can activate the lyric services and their order in the search<br />Opens an options window where you can change settings<br />Opens a windows file explorer in the data/logs folder (%USERPROFILE%\Documents\LyricsFinder\)
+| Tools                           || Start/Stop search all<br />Start/Stop play<br />Fast forward/rewind playback<br />Lyric services<br />Options<br />Show logs folder || Same as the action button with the same name<br />Start or stop playing<br />Controls the Media Center playback<br />Opens a window where you can activate the lyric services and their order in the search<br />Opens an options window where you can change settings<br />Opens a windows file explorer in the data/logs folder (%USERPROFILE%\Documents\LyricsFinder\)
 |-
-| Help                            || Help contents<br />Look for updates<br />About LyricsFinder  || Displays this wiki page<br />Checks the releases page if there new versions of LyricsFinder available<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document
+| Help                            || Help contents<br />Bug reports and Development issues<br />Look for updates<br />About LyricsFinder  || Displays this wiki page<br />Links to project pages on GitHub<br />Checks the releases page if there new versions of LyricsFinder available<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document
 |}
+
+Media Center playback controls can be found to the right of the menus.
+
+You can start and pause the playback and move the slider back and forth.
 
 === Grid Columns ===
 The columns in the current "Playing Now" list grid are:
