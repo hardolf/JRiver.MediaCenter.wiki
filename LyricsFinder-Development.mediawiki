@@ -58,3 +58,14 @@ This is done in Visual Studio using the "Project Dependencies..." menu item in t
 
 All the lyrics service projects' main classes are decendents of ''AbstractLyricService'' in the ''LyricsFinderCore'' assembly.<br />
 The ''AbstractLyricService'' is handling most of the processing of the found lyrics and communicating these search results to the GUI.
+
+== Lyric Service Configuration ==
+
+The lyric service's configuration files are only used during the first/initial startup.<br />
+After the first/initial startup, the XML datafile is used for keeping the settings.
+
+The XML datafile location is defined in the "LyricsFinderCore.dll.config" configuration file, 
+in the "localAppDataFile" appSetting.
+
+Default XML datafile location:
+"%USERPROFILE%\Documents\LyricsFinder\LyricsFinder.xml" 
