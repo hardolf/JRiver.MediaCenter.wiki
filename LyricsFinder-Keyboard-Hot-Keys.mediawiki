@@ -13,33 +13,33 @@ These hot keys are only available when using the standalone LyricsFinder:
 {| class="wikitable"
 ! style="text-align:left;" | Hot key !! Function
 |- 
-| Alt + A || Open the "About" dialog window
+| Alt + A  || Open the "About" dialog window
 |- 
-| Alt + F || Open the File menu
+| Alt + F  || Open the File menu
 |- 
-| Alt + H || Open the Help menu
+| Alt + H  || Open the Help menu
 |- 
-| Alt + L || Edit the lyric for the selected item
+| Alt + L  || Edit the lyric for the selected item
 |- 
-| Alt + O || Open the Options dialog
+| Alt + O  || Open the Options dialog
 |- 
-| Alt + R || Reload the current list from Media Center
+| Alt + R  || Reload the current list from Media Center
 |- 
-| Alt + S || Automatic lyrics search for all items in the list
+| Alt + S  || Automatic lyrics search for all items in the list
 |- 
-| Alt + T || Open the Tools menu
+| Alt + T  || Open the Tools menu
 |- 
-| Alt + U || Look for updates
+| Alt + U  || Look for updates
 |- 
-| Alt + Y || Open the Lyric services dialog
+| Alt + Y  || Open the Lyric services dialog
+|- 
+| Alt + F4 || Close the LyricsFinder standalone program<br />You may be asked to save the data
 |- 
 | Ctrl + P<br />or Space   || Start / pause playing the selected item
 |- 
-| Enter   || Start / stop playing the selected item
+| Enter    || Start / stop playing the selected item
 |- 
-| Esc     || Close the LyricsFinder standalone program<br />You may be asked to save the data
-|- 
-| F1      || Open the LyricsFinder User Manual Web page
+| F1       || Open the LyricsFinder User Manual Web page
 |}
 
 = Lyrics Window =
