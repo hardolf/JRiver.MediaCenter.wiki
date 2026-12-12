@@ -3,7 +3,9 @@ This page describes the installation of the LyricsFinder.
 __TOC__
 
 = Release =
-You can find the current and previous release binary files on GitHub here: https://github.com/hardolf/JRiver.MediaCenter/releases
+You can find the release binary files on GitHub here:
+* From v1.4.0: https://github.com/hardolf/JRiver.MediaCenter-LyricsFinder/releases
+* Earlier releases: https://github.com/hardolf/JRiver.MediaCenter/releases
 
 The GitHub repository also includes a wiki and a project page for bug reporting as well.
 
@@ -22,10 +24,12 @@ Follow these steps:
 # If installing the plug-in, the JRiver Media Center should not be running
 # Run the Setup.exe file
 
+From v1.4.0 the setup ZIP file holds two setup programs, LyricsFinderPluginSetup.exe and LyricsFinderStandaloneSetup.exe, which are installed and uninstalled independently. Each removes an earlier version first and keeps your settings.
+
 == Alternative LyricsFinder Installation Method ==
 If you don't want to use the Setup.exe installation program to install the '''standalone''' LyricsFinder, you can simply copy all the files to the destination folder on your PC.<br />
 This is sometimes called the "XCOPY installation method".<br />
-You can find all necessary files in the release, e.g. in the "LyricsFinderFiles.1.3.1.zip" file.
+You can find all necessary files in the release, e.g. in the "LyricsFinderFiles.<version>.zip" file.
 
 When it comes to installing the LyricsFinder as a '''Media Center plug-in''', there is no alternative to the Setup.exe at this point.
 
@@ -41,6 +45,8 @@ See the next section for configuration.
 LyricsFinder places configuration data, log files etc. in this folder on the target machine:
 
 '''%USERPROFILE%\Documents\LyricsFinder\'''
+
+From v1.4.0 this is your Documents folder as Windows knows it, also if you have moved it; ''Tools'' > ''Options'' shows the exact path.
 
 == Media Center ==
 You must enable the Media Network in the Options window in Media Center (Ctrl+O or menu Tools > Options).

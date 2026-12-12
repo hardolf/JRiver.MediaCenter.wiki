@@ -3,17 +3,16 @@ This page describes some development details for the LyricsFinder.
 __TOC__
 
 = Source =
-The LyricsFinder is developed in Visual Studio 2017 and 2019, in C# language.
+The LyricsFinder is developed in Visual Studio, currently Visual Studio 2026, in C# language.
 
 You can find the source files on GitHub here: https://github.com/hardolf/JRiver.MediaCenter.<br />The solution file is "/LyricsFinder.sln" and the projects are in the "/LyricsFinder" ´subfolder.
 
-The GitHub repository also includes the release binaries, this wiki and 2 project pages:
+The GitHub repository also includes this wiki and the issue list for bug reports and user feedback: https://github.com/hardolf/JRiver.MediaCenter/issues
 
-* Bug reporting and user feedback: https://github.com/hardolf/JRiver.MediaCenter/projects/3
-* Development issues: https://github.com/hardolf/JRiver.MediaCenter/projects/2
+The release binaries are in the repository up to v1.3.6, and from v1.4.0 in https://github.com/hardolf/JRiver.MediaCenter-LyricsFinder/releases
 
 = Solution Projects =
-The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" subfolder (except for the last two):
+The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" subfolder (except for the last four: the shared components are in the "/SharedComponents" folder and the tests in the "/Tests" folder):
 
 {| class="wikitable"
 ! style="text-align:left; font-size:small" | Name !! Comments
@@ -30,9 +29,13 @@ The solution "/LyricsFinder.sln" contains these projects in the "/LyricsFinder" 
 |-
 | Installation       || Used in the release creation process.
 |-
-| Utility            || Like the name suggests, you will find several small utility methods here, as well as solution-wide constants.<br />The project is not in the ''LyricsFinder'' folder but in the root folder,<br />because it may also be shared by other projects in the future.
+| Utility            || Like the name suggests, you will find several small utility methods here, as well as solution-wide constants.<br />The project is not in the ''LyricsFinder'' folder but in the ''SharedComponents'' folder,<br />because it may also be shared by other projects in the future.
 |-
-| MessageInspection  || Used in lyric service projects that connects to SOAP services.<br />This class handles proper logging of requests and responses to and from the lyric service.<br />The project is not in the ''LyricsFinder'' folder but in the root folder,<br />because it may also be shared by other projects in the future.
+| McWsProxy          || The client for the Media Center web service (MCWS), shared with other projects.<br />The project is in the ''SharedComponents'' folder.
+|-
+| LyricsFinder.Tests || Unit tests that need no network, no data file and no user configuration.<br />The project is in the ''Tests'' folder.
+|-
+| MessageInspection  || Used in lyric service projects that connects to SOAP services.<br />This class handles proper logging of requests and responses to and from the lyric service.<br />The project is not in the ''LyricsFinder'' folder but in the ''SharedComponents'' folder,<br />because it may also be shared by other projects in the future.
 |}
 
 = Lyric Service Projects =
@@ -68,4 +71,6 @@ The XML datafile location is defined in the "LyricsFinderCore.dll.config" config
 in the "localAppDataFile" appSetting.
 
 Default XML datafile location:
-"%USERPROFILE%\Documents\LyricsFinder\LyricsFinder.xml" 
+"%USERPROFILE%\Documents\LyricsFinder\LyricsFinder.xml"
+
+From v1.4.0 this is your Documents folder as Windows knows it, also if you have moved it; ''Tools'' > ''Options'' shows the exact path. 

@@ -21,7 +21,7 @@ Features:
 * Uses the JRiver Media Center REST Web service (MCWS), thus allowing the LyricsFinder standalone program and the Media Center to be on different machines.
 
 = Installation =
-The LyricsFinder can be installed on 32- or 64-bit Windows systems, from Windows 7 and newer.
+The LyricsFinder can be installed on 32- or 64-bit Windows systems, from Windows 7 and newer. .NET Framework 4.8 is required.
 
 [[LyricsFinder Installation | Look here for installation instructions]]
 
@@ -33,6 +33,6 @@ The user manual is found in this wiki.
 
 
 = Development =
-The LyricsFinder is maintained in Microsoft Visual Studio 2017, 2019 and newer, minimum Community edition, using the C# language.
+The LyricsFinder is maintained in Microsoft Visual Studio, currently Visual Studio 2026, minimum Community edition, using the C# language.
 
 [[LyricsFinder Development | Look here for development details]]

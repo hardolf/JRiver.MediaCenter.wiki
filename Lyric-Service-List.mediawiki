@@ -5,7 +5,7 @@ These lyric service clients are currently implemented in the LyricsFinder:
 {| class="wikitable" style="font-size:small; width: 100%;"
 ! style="text-align:left;" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
 |- 
-| ApiseedsService    || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || No user ID required, token required, may be obtained from the documentation site.
+| ApiseedsService    || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || Removed in LyricsFinder v1.4.0, as the Apiseeds service seems to have been hijacked by malware.
 |- 
 | AZLyricsService    || AZLyrics     || https://azlyrics.com/ || &nbsp; || https://search.azlyrics.com/search.php || None || No user ID or token required.<br />
 This service is best suited to manual searches, otherwise there is a risk of temporary banning of your IP address.<br />
@@ -24,7 +24,8 @@ Added in LyricsFinder v1.3
 |-
 | MusiXmatchService  || Musixmatch API || http://www.musixmatch.com/ || https://developer.musixmatch.com/documentation || http://api.musixmatch.com/ws/1.1/ || Only the first 30% of the found lyric text is returned under the free plan.<br />Paid plans are available. || No user ID required, token required, may be obtained from: https://developer.musixmatch.com/signup.
 |-
-| Stands4Service     || STANDS4 Lyrics.com || https://www.lyrics.com/ || https://www.abbreviations.com/api.php || https://www.abbreviations.com/services/v2/lyrics.php || Limit of 100 requests per day under the free plan.<br />Paid plans are available. || User ID and token required, may be obtained from the documentation site.
+| Stands4Service     || STANDS4 Lyrics.com || https://www.lyrics.com/ || https://www.abbreviations.com/api.php || https://www.abbreviations.com/services/v2/lyrics.php || Limit of 100 requests per day under the free plan.<br />Paid plans are available. || User ID and token required, may be obtained from the documentation site.<br />
+Currently blocked by the site's bot protection; from v1.4.0 LyricsFinder reports this as such.
 |}
 
 '''Please note:'''

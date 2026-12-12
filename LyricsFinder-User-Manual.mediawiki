@@ -35,9 +35,9 @@ The menu strip has these menus:
 |- 
 | File                            || Reload current playlist<br />Select playlist<br />Save items to MediaCenter || Reconnects to Media Center and reads the "Playing Now" list again.<br />Select another playlist from the Media Center<br />Save the found or changed lyrics to the item songs' tags, please note: only tested om MP3 files!
 |- 
-| Tools                           || Start/Stop search all<br />Start/Stop play<br />Fast forward/rewind playback<br />Lyric services<br />Options<br />Show logs folder || Same as the action button with the same name<br />Start or stop playing<br />Controls the Media Center playback<br />Opens a window where you can activate the lyric services and their order in the search<br />Opens an options window where you can change settings<br />Opens a windows file explorer in the data/logs folder (%USERPROFILE%\Documents\LyricsFinder\)
+| Tools                           || Start/Stop search all<br />Start/Stop play<br />Fast forward/rewind playback<br />Lyric services<br />Options<br />Show logs folder || Same as the action button with the same name<br />Start or stop playing<br />Controls the Media Center playback<br />Opens a window where you can activate the lyric services and their order in the search<br />Opens an options window where you can change settings<br />Opens a windows file explorer in the data/logs folder (%USERPROFILE%\Documents\LyricsFinder\; from v1.4.0 your Documents folder, also if you have moved it)
 |-
-| Help                            || Help contents<br />Bug reports and Development issues<br />Look for updates<br />About LyricsFinder  || Displays this wiki page<br />Links to project pages on GitHub<br />Checks the releases page if there new versions of LyricsFinder available<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document
+| Help                            || Help contents<br />Bug reports (up to v1.3.6 also Development issues)<br />Look for updates<br />About LyricsFinder  || Displays this wiki page<br />Opens the issue list on GitHub<br />Checks the releases page if there new versions of LyricsFinder available<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document
 |}
 
 Media Center playback controls can be found to the right of the menus.
