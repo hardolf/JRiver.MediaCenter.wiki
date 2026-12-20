@@ -4,34 +4,38 @@ These lyric service clients are currently implemented in the LyricsFinder:
 
 {| class="wikitable" style="font-size:small; width: 100%;"
 ! style="text-align:left;" | Project Name !! Service Name !! Company URL !! Service Documentation URL !! Service URL !! Restrictions !! Comments
-|- 
-| ApiseedsService    || Apiseeds Lyrics API || https://apiseeds.com/ || https://apiseeds.com/documentation/lyrics || https://orion.apiseeds.com/api/music/lyric/ || None || Removed in LyricsFinder v1.4.0, as the Apiseeds service seems to have been hijacked by malware.
-|- 
-| AZLyricsService    || AZLyrics     || https://azlyrics.com/ || &nbsp; || https://search.azlyrics.com/search.php || None || No user ID or token required.<br />
-This service is best suited to manual searches, otherwise there is a risk of temporary banning of your IP address.<br />
-If you experience the HTTP error 403 (Forbidden), you could try the AZLyrics site in a browser (https://azlyrics.com/) and tick the checkbox telling the site that you are no robot.<br />
-Also, increase the "Delay between searches" in the Tools > Options menu, e.g. to 3000 milliseconds or more.
 |-
-| CajunLyricsService || CajunLyrics  || https://www.cajunlyrics.com/?page=api || https://www.cajunlyrics.com/?page=api || http://api.cajunlyrics.com || None || No user ID or token required.<br />
+| LrclibService      || LRCLIB       || https://lrclib.net/ || https://lrclib.net/docs || https://lrclib.net/api || None || No user ID or token required. An application ID (Lrclib-App-Id) is optional and allows more requests per minute.<br />
+Active from the start.<br />
+Added in LyricsFinder v1.4.1
+|-
+| CajunLyricsService || CajunLyrics  || https://www.cajunlyrics.com/?page=api || https://www.cajunlyrics.com/?page=api || https://api.cajunlyrics.com || None || No user ID or token required.<br />
 Specializing in cajun music lyrics, mostly in french.<br />
 Added in LyricsFinder v1.3
 |-
-| ChartLyricsService || Chart Lyrics || http://www.chartlyrics.com || http://api.chartlyrics.com/ || http://api.chartlyrics.com/apiv1.asmx?WSDL || None || No user ID or token required.
-|-
-| LololyricsService  || Lololyrics   || http://api.lololyrics.com/ || http://api.lololyrics.com/ || http://api.lololyrics.com/0.5/getLyric || None || No user ID or token required.<br />
-Specializing in lyrics for Electronic music like Dance, House etc.<br />
-Added in LyricsFinder v1.3
-|-
-| MusiXmatchService  || Musixmatch API || http://www.musixmatch.com/ || https://developer.musixmatch.com/documentation || http://api.musixmatch.com/ws/1.1/ || Only the first 30% of the found lyric text is returned under the free plan.<br />Paid plans are available. || No user ID required, token required, may be obtained from: https://developer.musixmatch.com/signup.
+| MusiXmatchService  || Musixmatch API || https://www.musixmatch.com/ || https://docs.musixmatch.com/lyrics-api/introduction/ || https://api.musixmatch.com/ws/1.1 || Only paid plans are available.<br />The number of lyrics per day may be limited by the plan. || No user ID required, token (API key) required, may be obtained from: https://about.musixmatch.com/api-pricing
 |-
 | Stands4Service     || STANDS4 Lyrics.com || https://www.lyrics.com/ || https://www.abbreviations.com/api.php || https://www.abbreviations.com/services/v2/lyrics.php || Limit of 100 requests per day under the free plan.<br />Paid plans are available. || User ID and token required, may be obtained from the documentation site.<br />
 Currently blocked by the site's bot protection; from v1.4.0 LyricsFinder reports this as such.
 |}
 
+'''Tip:''' By default, "Search all" asks all active lyric services at the same time for each song, which is the fastest. If a lyric service with a daily limit, e.g. Musixmatch, keeps running out, you may set "Serial service requests during automatic search all" in ''Tools'' > ''Options''. The services are then asked one at a time, in the order of the list, until one of them finds a lyric, so put LRCLIB, which has no such limit, at the top of the list.<br />
+This spares the limits of the other services, but "Search all" takes longer, as each song waits for one service after the other.
+
+These lyric services are opted out or no longer included:
+
+* Apiseeds: removed in LyricsFinder v1.4.0, as the service seems to have been hijacked by malware.
+* AZLyrics: removed in LyricsFinder v1.4.1, as the address for the searches no longer exists, and the site blocks programs.
+* ChartLyrics and Lololyrics: removed in LyricsFinder v1.4.1, as their services no longer answer.
+* lyrics.ovh (https://github.com/NTag/lyrics.ovh): considered for LyricsFinder v1.4.1, but opted out. It asks LRCLIB first, which LyricsFinder already uses directly, and otherwise collects the lyrics from other web sites. Its answer does not tell which song it found, and it may answer with a similar song, e.g. another part of the song, so LyricsFinder could not check the lyric.
+
 '''Please note:'''
 For the lyric services where the table column "Comments" states that a Token and/or User ID is required, '''you must contact the Web site yourself to obtain the required information'''.
-Until you do that, the lyric service cannot be used in LyricsFinder.
+Until you do that, the lyric service cannot be used in LyricsFinder. From v1.4.1 it is skipped in the searches, and LyricsFinder tells so if the service is active.
 
 More lyric services may be added in future versions, and they are easily added to the LyricsFinder.
 
-See also: https://www.programmableweb.com/apis/directory/
+See also:
+
+* The music section of this list of public APIs: https://github.com/public-apis/public-apis#music
+* The lyrics APIs on RapidAPI: https://rapidapi.com/collection/lyrics-apis

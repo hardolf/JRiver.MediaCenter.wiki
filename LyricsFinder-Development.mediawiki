@@ -71,6 +71,9 @@ The XML datafile location is defined in the "LyricsFinderCore.dll.config" config
 in the "localAppDataFile" appSetting.
 
 Default XML datafile location:
-"%USERPROFILE%\Documents\LyricsFinder\LyricsFinder.xml"
+"%MYDOCUMENTS%\LyricsFinder\LyricsFinder.xml"
 
-From v1.4.0 this is your Documents folder as Windows knows it, also if you have moved it; ''Tools'' > ''Options'' shows the exact path. 
+%MYDOCUMENTS% is LyricsFinder's own token, not an environment variable. It is replaced by the user's Documents folder as Windows reports it, so it follows a moved Documents folder; ordinary environment variables are expanded afterwards.<br />
+Versions before 1.4.0 used "%USERPROFILE%\Documents\LyricsFinder\LyricsFinder.xml", which ignores a moved Documents folder. A config file that still holds that value keeps working.
+
+''Tools'' > ''Options'' shows the exact path.

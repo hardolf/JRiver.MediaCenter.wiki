@@ -35,7 +35,7 @@ The menu strip has these menus:
 |- 
 | File                            || Reload current playlist<br />Select playlist<br />Save items to MediaCenter || Reconnects to Media Center and reads the "Playing Now" list again.<br />Select another playlist from the Media Center<br />Save the found or changed lyrics to the item songs' tags, please note: only tested om MP3 files!
 |- 
-| Tools                           || Start/Stop search all<br />Start/Stop play<br />Fast forward/rewind playback<br />Lyric services<br />Options<br />Show logs folder || Same as the action button with the same name<br />Start or stop playing<br />Controls the Media Center playback<br />Opens a window where you can activate the lyric services and their order in the search<br />Opens an options window where you can change settings<br />Opens a windows file explorer in the data/logs folder (%USERPROFILE%\Documents\LyricsFinder\; from v1.4.0 your Documents folder, also if you have moved it)
+| Tools                           || Start/Stop search all<br />Start/Stop play<br />Fast forward/rewind playback<br />Lyric services<br />Options<br />Show logs folder || Same as the action button with the same name<br />Start or stop playing<br />Controls the Media Center playback<br />Opens a window where you can activate the lyric services and their order in the search<br />Opens an options window where you can change settings<br />Opens a windows file explorer in the data/logs folder (the LyricsFinder folder in your Documents folder)
 |-
 | Help                            || Help contents<br />Bug reports (up to v1.3.6 also Development issues)<br />Look for updates<br />About LyricsFinder  || Displays this wiki page<br />Opens the issue list on GitHub<br />Checks the releases page if there new versions of LyricsFinder available<br />Shows the LyricsFinder version and has a link to the ReleaseNotes document
 |}
@@ -99,17 +99,26 @@ Currently there are these lyric services in LyricsFinder:
 Instead of editing and/or searching for lyrics one song at a time, you can let LyricsFinder search for lyrics for all the songs in the playlist and either skip or overwrite existing lyrics, depending on your choice.
 
 For each song, the first lyric found will be the one used.<br />
+The automatic search only takes a lyric if both artist and title match. From v1.4.1 a note in the title such as "(Live)", "(Remastered 2011)" or "(CD 1)" is ignored, while "(Part 2)" is not.<br />
 This is why you can change the order of the lyric services (in the Lyric Service Window), so that your favorite service has  the first search attempt for each song.
 
 Depending on how many songs you have in the "Playing Now" list - and how many lyric services you have activated, the automatic search may take a considerable amount of time.
 
-You should also consider any restrictions on the number of search requests per day, for example.<br />
-If the search exceeds a given active lyric service's quota, the automatic search will stop with an error message.
+You should also consider any restrictions on the number of search requests per day, for example.
 
-You then have the option to deactivate the lyric service and resume the automatic search - or just wait 'till next day to continue.
+From v1.4.1 the automatic search can run unattended:
+* If an active lyric service is missing its token or user ID, you are asked before the search starts. Such a service is skipped.
+* A lyric service that rejects the requests, e.g. because of a wrong token, an exceeded quota or bot protection, is not used for the rest of the LyricsFinder session.
+* A lyric service that fails three times in a row is left out for the rest of that search.
+* The search continues with the remaining lyric services, and one message at the end names the services that dropped out.
+* A song gets the status "Not found" when at least one lyric service answered, but had no lyric for it. When none of the lyric services gave an answer at all, e.g. because of network errors, the song gets the status "Error" instead, so it can be told apart from a song that has no lyric.
+* If all the active lyric services drop out in this way, there are no lyric services left to ask. The search then stops, and the remaining songs are not processed.
+* With the option ''Serial service requests during automatic search all'', the lyric services are asked one at a time for each song, until one of them finds a lyric. This saves requests, but takes longer. Several songs are still searched at the same time, see the option ''Maximum queue length''.
+
+Before v1.4.1 the automatic search stopped with an error message when a lyric service exceeded its quota.
 
 = Saving the Changes =
-If the new lyrics are different from the old ones, you can see the message "Playlist data changed" in the top right corner of the Main Window.
+If the new lyrics are different from the old ones, you can see the message "Playlist data changed" in the bottom left corner of the Main LyricsFinder Window.
 
 This signals that the data is changed and that you should save it.
 

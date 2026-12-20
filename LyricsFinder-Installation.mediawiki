@@ -12,8 +12,8 @@ The GitHub repository also includes a wiki and a project page for bug reporting 
 = Installation =
 Before the installation, you must make a couple of decisions:
 
-* Full or custom installation? i.e. plug-in, standalone and documentation - or just some of them?
-* If more than one JRiver Media Center is installed, which one should have the plug-in? (like they say in "Highlander": "''There can be only one''")
+* Plug-in and standalone - or just one of them?
+* If more than one JRiver Media Center version is installed, which one should have the plug-in? See [[#Several Media Center Versions | Several Media Center Versions]] below.
 
 Follow these steps:
 
@@ -33,6 +33,17 @@ You can find all necessary files in the release, e.g. in the "LyricsFinderFiles.
 
 When it comes to installing the LyricsFinder as a '''Media Center plug-in''', there is no alternative to the Setup.exe at this point.
 
+== Several Media Center Versions ==
+If you have more than one Media Center version installed on your PC, install the plug-in into only one of them. All Media Center versions on a PC share one plug-in registration in Windows, so ''Settings'' > ''Apps'' > ''Installed apps'' in Windows shows only the latest installation, and uninstalling it removes the plug-in from every Media Center version.
+
+When you move to a new major version of Media Center, first uninstall the plug-in in ''Settings'' > ''Apps'' > ''Installed apps'' in Windows, then run LyricsFinderPluginSetup.exe and choose the new version.
+
+If the old Media Center version is kept and reports an error at startup, remove LyricsFinder under ''Options'' > ''Services'' > ''Interface Plug-ins'' there.
+
+== Uninstallation ==
+Starting from v1.4.0, the plug-in and the standalone program are uninstalled independently, from ''Settings'' > ''Apps'' > ''Installed apps'' in Windows.<br />
+After uninstalling the plug-in, Media Center may report an error during startup because it can no longer find the plug-in. If so, go to ''Options'' > ''Services'' > ''Interface Plug-ins'' in Media Center and remove LyricsFinder.
+
 = Before First Start =
 Before starting the Media Center with the LyricsFinder plug-in or the standalone version of LyricsFinder, you must configure the Media Center.<br />
 Otherwise the LyricsFinder will not be able to connect with the Media Center, nor will the lyric services function as expected.
@@ -44,9 +55,9 @@ See the next section for configuration.
 == LyricsFinder Data Folder ==
 LyricsFinder places configuration data, log files etc. in this folder on the target machine:
 
-'''%USERPROFILE%\Documents\LyricsFinder\'''
+'''The LyricsFinder folder in your Documents folder'''
 
-From v1.4.0 this is your Documents folder as Windows knows it, also if you have moved it; ''Tools'' > ''Options'' shows the exact path.
+This is your Documents folder as Windows knows it, also if you have moved it; ''Tools'' > ''Options'' shows the exact location.
 
 == Media Center ==
 You must enable the Media Network in the Options window in Media Center (Ctrl+O or menu Tools > Options).
@@ -56,33 +67,32 @@ You must enable the Media Network in the Options window in Media Center (Ctrl+O 
 Make a note of the '''Access Key''' and the '''Username''' and '''Password''' - you'll need those later on.
 
 == LyricsFinder ==
-Prior to version 1.2, the configuration of the LyricsFinder was done by editing a number of individual configuration files.<br />
+All settings are kept in '''LyricsFinder.xml''' in the data folder: the Media Center connection, the options and the lyric services.<br />
+You normally change them in LyricsFinder, from ''Tools'' > ''Options'' and ''Tools'' > ''Lyric services'', not in the file.
 
-From version 1.2 and onwards, configuration is concentrated on these files:
+These files in the application folder are only needed in special cases:
 
 {| class="wikitable"
 ! style="text-align:left;" | Configuration File !! Functions
 |- 
-| LyricsFinderCore.dll.config  || Main configuration file for both plug-in and standalone program.<br />Here you configure the location of the LyricsFinder data folder.<br />The file is located in the application folder.
+| LyricsFinderCore.dll.config  || To move the data folder, in the "localAppDataFile" setting.
 |-
-| LyricsFinderExe.exe.config   || The only setting here is for debugging purposes, you may never need it.<br />The file is located in the application folder.
+| Log4net.Plugin.xml<br />Log4net.Standalone.xml || The logging settings of the plug-in and the standalone program, e.g. more detail when tracking down an error.
 |-
-| LyricsFinder.xml             || All settings/options for the LyricsFinder and the lyric services,<br />e.g. name, company and connection as well as the credit note format (the text to be placed at the end of the found lyrics).<br />The file is located in the data folder.
-|-
-| Log4net.Plugin.xml           || Logging settings for the LyricsFinder plugin for the Media Center.<br />The file is located in the data folder.
-|-
-| Log4net.Standalone.xml       || Logging settings for the LyricsFinder standalone program.<br />The file is located in the data folder.
+| LyricsFinderExe.exe.config   || Debugging settings only, you may never need it.
 |}
 
 = First Start =
 If you have installed the LyricsFinder as a plug-in, it should be readily available under the "Services & plug-ins" menu in the left navigation pane of Media Center.
 
-I not, try to show it using the Options window:
+If not, try to show it using the Options window:
 
 [[https://github.com/hardolf/JRiver.MediaCenter/blob/master/Images/LyricsFinder_MediaCenter_Plugin_Show_600x503.png]]
 
 == First Configuration ==
-As mentioned earlier, the configuration is done in LyricsFinder at the first start from version 1.2.
+As mentioned earlier, the configuration is done in LyricsFinder at the first start.
+
+You only set up the configuration in either the plug-in or the standalone program. The other one uses the same configuration, as long as both run on the same PC under the same Windows user.
 
 A window will pop up where you can set these Media Center connection parameters:
 
@@ -92,7 +102,9 @@ A window will pop up where you can set these Media Center connection parameters:
 * Web service (MCWS) URL
 
 All these parameters can be found and set up during the initial ''Media Center'' setup as described above.<br />
-After this first configuration, the parameters can be changed from the menu ''Tools'' > ''MC connection''.
+After this first configuration, the parameters can be changed from the menu ''Tools'' > ''Options''.
+
+From v1.4.1 the window can also be closed while Media Center connection parameters are missing. You are then warned which ones are missing, and LyricsFinder stays open without a connection; the status line tells you what to do.
 
 You will also see these configuration options:
 
@@ -102,6 +114,10 @@ You will also see these configuration options:
 * Delay between searches
 * No lyrics search filter
 * Mouse move: open lyrics form
+* Serial service requests during automatic search all
+* Strict search only
+* Collect playlist info on MC reconnect, plug-in
+* Collect playlist info on MC reconnect, standalone
 
 There are tooltips available to guide you through the configuration - or you may simply accept the defaults.
 

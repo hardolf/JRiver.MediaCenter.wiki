@@ -24,10 +24,12 @@ You can change the selected service's position relative to the other services by
 If you put a service on the top of the list, this service will be used first in a manual or automatic search.<br />
 In the case of the automatic search, if the first service finds a lyric, this lyric will be the one chosen for the song.
 
+From v1.4.1 an active service that is missing its token or user ID is shown in red with a warning icon, as it is skipped in the searches. The window then opens with the first such service selected, so you can enter the missing setting.
+
 == Service Information Panel ==
 In the bottom panel the information on the selected lyric service is displayed.
 
-The information is read from the LyricsFinder.xml file in the LyricsFinder data folder (%USERPROFILE%\Documents\LyricsFinder\).
+The information is read from the LyricsFinder.xml file in the LyricsFinder data folder, the LyricsFinder folder in your Documents folder; ''Tools'' > ''Options'' shows the exact location.
 
 The editable content is displayed in text boxes with borders and it may be changed there.<br />
 When you close the window or select another lyric service in the list, you are asked if you want to save the changes.
